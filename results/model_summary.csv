@@ -1,0 +1,7 @@
+Model,Vectorization,Accuracy
+"Naive Bayes
+(BoW)",BoW,1.0
+"Logistic Regression
+(TF-IDF)",TF-IDF,1.0
+"BiLSTM
+(Embeddings)",Embeddings,1.0

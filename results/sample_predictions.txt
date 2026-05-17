@@ -1,0 +1,43 @@
+Sample Predictions - BiLSTM Model
+============================================================
+
+[CORRECT] Text      : like new payment easy use ticket number
+           True      : positive
+           Predicted : positive
+
+[CORRECT] Text      : great service clear communication from support team
+           True      : positive
+           Predicted : positive
+
+[CORRECT] Text      : refund still pending experience frustrating
+           True      : negative
+           Predicted : negative
+
+[CORRECT] Text      : app crashes whenever try use analytics
+           True      : negative
+           Predicted : negative
+
+[CORRECT] Text      : response from team helpful professional
+           True      : positive
+           Predicted : positive
+
+[CORRECT] Text      : someone explain difference between plans
+           True      : neutral
+           Predicted : neutral
+
+[CORRECT] Text      : like new video call easy use
+           True      : positive
+           Predicted : positive
+
+[CORRECT] Text      : like new report download easy use
+           True      : positive
+           Predicted : positive
+
+[CORRECT] Text      : someone explain difference between plans
+           True      : neutral
+           Predicted : neutral
+
+[CORRECT] Text      : want understand warranty terms product
+           True      : neutral
+           Predicted : neutral
+
